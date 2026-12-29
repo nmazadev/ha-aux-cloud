@@ -163,6 +163,18 @@
               "fan_only": "Fan only",
               "heat": "Heat"
             }
+          },
+          "fan_mode": {
+            "state": {
+              "auto": "Auto",
+              "low": "Low",
+              "medium_low": "Medium low",
+              "medium": "Medium",
+              "medium_high": "Medium high",
+              "high": "High",
+              "turbo": "Turbo",
+              "silent": "Silent"
+            }
           }
         }
       }

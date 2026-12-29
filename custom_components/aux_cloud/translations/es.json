@@ -1,0 +1,257 @@
+{
+  "config": {
+    "flow_title": "AUX Cloud: {name}",
+    "abort": {
+      "already_configured": "Esta cuenta de AUX Cloud ya está configurada.",
+      "missing_credentials": "Se requieren el correo electrónico y la contraseña.",
+      "wrong_account": "Las credenciales pertenecen a otra cuenta de AUX Cloud.",
+      "reauth_successful": "La autenticación de AUX Cloud se actualizó correctamente.",
+      "reconfigure_successful": "La configuración de AUX Cloud se actualizó correctamente.",
+      "bad_credentials": "La cuenta o la contraseña de AUX Cloud son incorrectas.",
+      "session_expired": "La sesión de AUX Cloud expiró. Revisa tus credenciales.",
+      "api_unavailable": "La API de AUX Cloud no está disponible en este momento.",
+      "rate_limited": "AUX Cloud está limitando las solicitudes temporalmente.",
+      "cannot_connect": "No se pudo conectar con el servidor de AUX Cloud.",
+      "phone_number_required": "Se requiere el número de teléfono para iniciar sesión con teléfono.",
+      "unknown": "Error inesperado"
+    },
+    "error": {
+      "bad_credentials": "La cuenta o la contraseña de AUX Cloud son incorrectas.",
+      "session_expired": "La sesión de AUX Cloud expiró. Revisa tus credenciales.",
+      "api_unavailable": "La API de AUX Cloud no está disponible en este momento. Inténtalo más tarde.",
+      "rate_limited": "AUX Cloud está limitando las solicitudes temporalmente. Inténtalo más tarde.",
+      "cannot_connect": "No se pudo conectar con el servidor de AUX Cloud.",
+      "invalid_auth": "Autenticación no válida",
+      "phone_number_required": "Se requiere el número de teléfono para iniciar sesión con teléfono.",
+      "unknown": "Error inesperado"
+    },
+    "step": {
+      "user": {
+        "title": "Iniciar sesión en AUX Cloud",
+        "description": "Elige cómo iniciar sesión. Se recomienda el correo electrónico para cuentas europeas.",
+        "menu_options": {
+          "email": "Correo electrónico",
+          "phone": "Número de teléfono"
+        }
+      },
+      "email": {
+        "title": "Iniciar sesión con correo electrónico",
+        "description": "Europa está seleccionada por defecto. Elige la región de tu cuenta de AUX Cloud.",
+        "data": {
+          "email": "Correo electrónico",
+          "password": "Contraseña",
+          "region": "Región"
+        }
+      },
+      "phone": {
+        "title": "Iniciar sesión con número de teléfono",
+        "description": "Ingresa el número de teléfono tal como se usa en AUX Cloud y selecciona la región de la cuenta.",
+        "data": {
+          "phone_number": "Número de teléfono",
+          "password": "Contraseña",
+          "region": "Región"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Actualizar la autenticación de AUX Cloud",
+        "description": "Ingresa las credenciales actuales de esta cuenta de AUX Cloud.",
+        "data": {
+          "email": "Correo electrónico",
+          "phone_number": "Número de teléfono",
+          "password": "Contraseña",
+          "region": "Región"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurar AUX Cloud",
+        "description": "Actualiza las credenciales o la región. La cuenta de AUX Cloud autenticada debe seguir siendo la misma.",
+        "data": {
+          "email": "Correo electrónico",
+          "phone_number": "Número de teléfono",
+          "password": "Contraseña",
+          "region": "Región"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "api_unavailable": {
+      "message": "AUX Cloud no está disponible: {error}"
+    },
+    "cannot_connect": {
+      "message": "No se pudo conectar con AUX Cloud: {error}"
+    },
+    "device_error": {
+      "message": "AUX Cloud no pudo controlar el dispositivo: {error}"
+    },
+    "invalid_auth": {
+      "message": "Falló la autenticación de AUX Cloud: {error}"
+    },
+    "rate_limited": {
+      "message": "Se alcanzó el límite de solicitudes de AUX Cloud: {error}"
+    },
+    "session_expired": {
+      "message": "La sesión de AUX Cloud expiró: {error}"
+    },
+    "unknown": {
+      "message": "Error inesperado de AUX Cloud: {error}"
+    },
+    "invalid_option": {
+      "message": "{option} no es una opción válida de AUX Cloud"
+    },
+    "invalid_operation": {
+      "message": "{operation} no es una operación válida de AUX Cloud"
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "eu": "Europa",
+        "usa": "Otras áreas / EE. UU.",
+        "cn": "China",
+        "rus": "Rusia"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ambient_temperature": {
+        "name": "Temperatura ambiente"
+      },
+      "water_tank_temperature": {
+        "name": "Temperatura del estanque de agua caliente"
+      },
+      "hot_water_temperature": {
+        "name": "Temperatura del agua caliente"
+      },
+      "ac_temperature": {
+        "name": "Temperatura del aire"
+      },
+      "err_flag": {
+        "name": "Código de error"
+      },
+      "energy_total": {
+        "name": "Energía total"
+      },
+      "energy_today": {
+        "name": "Energía hoy"
+      }
+    },
+    "water_heater": {
+      "aux_water": {
+        "name": "Calentador de agua"
+      }
+    },
+    "climate": {
+      "aux_heater": {
+        "name": "Calefactor",
+        "state": {
+          "off": "Apagado",
+          "heat": "Calentando",
+          "cool": "Enfriando"
+        }
+      },
+      "aux_ac": {
+        "name": "Aire acondicionado",
+        "state_attributes": {
+          "configured_hvac_mode": {
+            "name": "Modo configurado",
+            "state": {
+              "auto": "Automático",
+              "cool": "Frío",
+              "dry": "Seco",
+              "fan_only": "Solo ventilador",
+              "heat": "Calor"
+            }
+          },
+          "fan_mode": {
+            "state": {
+              "auto": "Automático",
+              "low": "Bajo",
+              "medium_low": "Medio bajo",
+              "medium": "Medio",
+              "medium_high": "Medio alto",
+              "high": "Alto",
+              "turbo": "Turbo",
+              "silent": "Silencioso"
+            }
+          }
+        }
+      }
+    },
+    "select": {
+      "aux_select_qtmode": {
+        "name": "Modo silencioso",
+        "state": {
+          "off": "Apagado",
+          "quiet_1": "Silencioso nivel 1",
+          "quiet_2": "Silencioso nivel 2"
+        }
+      },
+      "aux_select_auto_water_temp": {
+        "name": "Temperatura automática del agua",
+        "state": {
+          "off": "Apagado",
+          "level_1": "Ajuste 1",
+          "level_2": "Ajuste 2",
+          "level_3": "Ajuste 3",
+          "level_4": "Ajuste 4",
+          "level_5": "Ajuste 5",
+          "level_6": "Ajuste 6",
+          "level_7": "Ajuste 7",
+          "level_8": "Ajuste 8",
+          "user_defined": "Definido por el usuario"
+        }
+      }
+    },
+    "switch": {
+      "aux_ecomode": {
+        "name": "Modo eco"
+      },
+      "aux_ac_power": {
+        "name": "Encendido"
+      },
+      "aux_hp_power": {
+        "name": "Encendido de la bomba de calor"
+      },
+      "aux_water_power": {
+        "name": "Encendido del calentador de agua"
+      },
+      "aux_fast_hotwater": {
+        "name": "Agua caliente rápida"
+      },
+      "aux_aux_heat": {
+        "name": "Calefacción auxiliar"
+      },
+      "aux_self_cleaning": {
+        "name": "Autolimpieza"
+      },
+      "aux_child_lock": {
+        "name": "Bloqueo infantil"
+      },
+      "aux_comfortable_wind": {
+        "name": "Viento confortable"
+      },
+      "aux_health_mode": {
+        "name": "Modo salud"
+      },
+      "aux_mildew_proof": {
+        "name": "Antimoho"
+      },
+      "aux_sleep_mode": {
+        "name": "Modo sueño"
+      },
+      "aux_screen_display": {
+        "name": "Pantalla"
+      },
+      "aux_power_limit": {
+        "name": "Límite de potencia"
+      }
+    },
+    "number": {
+      "aux_power_limit_percentage": {
+        "name": "Porcentaje del límite de potencia"
+      }
+    }
+  }
+}
